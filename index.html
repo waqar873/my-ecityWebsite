@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-City Project</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <h1>E-City</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#report">Report Issue</a></li>
+                    <li><a href="#myreports">My Reports</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h2>Welcome to E-City</h2>
+            <p>Report civic issues in Karachi and track them easily.</p>
+        </div>
+    </section>
+
+    <!-- Report Issue Section -->
+    <section id="report" class="section">
+        <div class="container">
+            <h2>Report an Issue</h2>
+            <form>
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="Enter your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="issue-type">Issue Type</label>
+                <select id="issue-type">
+                    <option>Broken Road</option>
+                    <option>Garbage</option>
+                    <option>Street Light</option>
+                    <option>Drainage</option>
+                    <option>Electricity</option>
+                </select>
+
+                <label for="description">Description</label>
+                <textarea id="description" placeholder="Describe the issue"></textarea>
+
+                <label for="photo">Upload Photo</label>
+                <input type="file" id="photo">
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- My Reports Section -->
+    <section id="myreports" class="section">
+        <div class="container">
+            <h2>My Reports</h2>
+            <p>Track the status of your submitted issues. (Feature coming soon)</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>About E-City</h2>
+            <p>E-City is a platform to help Karachi citizens report and track civic issues efficiently. Our goal is to connect citizens with government authorities.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 E-City Project. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
